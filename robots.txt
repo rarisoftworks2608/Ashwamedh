@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /raw-assets/
+
+Sitemap: https://www.aryakashwamedh.com/sitemap.xml

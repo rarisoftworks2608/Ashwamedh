@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.aryakashwamedh.com/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.aryakashwamedh.com/assets/images/renders/hero-twilight-2400.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.aryakashwamedh.com/assets/images/floor-plans/2bhk-type-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.aryakashwamedh.com/assets/images/floor-plans/2bhk-type-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.aryakashwamedh.com/assets/images/floor-plans/3bhk.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.aryakashwamedh.com/assets/images/interiors/living-room-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.aryakashwamedh.com/assets/images/interiors/kitchen-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.aryakashwamedh.com/assets/images/interiors/master-bedroom-1.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.aryakashwamedh.com/privacy-policy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.aryakashwamedh.com/disclaimer.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
